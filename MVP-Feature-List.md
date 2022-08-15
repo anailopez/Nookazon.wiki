@@ -13,6 +13,6 @@
 * Logged in users can edit and delete their orders from their all orders page.
 
 ## 3. Reviews
-* Logged in users are able to post a review for any item they have purchased.
+* Logged in users are able to post a review for any item.
 * Logged in users can view their reviews from the specific item's page.
 * Logged in users can edit and delete any review that they've made.
